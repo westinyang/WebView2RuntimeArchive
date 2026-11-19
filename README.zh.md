@@ -2,6 +2,8 @@
 
 [English document](README.md)
 
+> Q群：413904300
+
 WebView2 `Fixed Version Runtime` 和 `NuGet Package` 存档
 
 > 官方资源

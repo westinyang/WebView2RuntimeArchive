@@ -2,6 +2,8 @@
 
 [中文文档](README.zh.md)
 
+> QQ Group: 413904300
+
 WebView2 `Fixed Version Runtime` and `NuGet Package` archive
 
 > Official resources
